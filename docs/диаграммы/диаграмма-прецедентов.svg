@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1240" viewBox="0 0 1600 1240" role="img" aria-labelledby="title desc">
+<title id="title">Диаграмма прецедентов школы танцев «Ритм жизни»</title>
+<desc id="desc">Клиент взаимодействует с направлениями, выбирает абонемент, предоставляет данные и оплачивает услуги. Менеджер консультирует, регистрирует клиентов, принимает оплату, выдаёт абонемент и назначает педагога. Педагоги групповых и индивидуальных занятий проводят соответствующие занятия.</desc>
+<defs><style>
+text{font-family:Arial,sans-serif;fill:#20243a}.head{font-size:34px;font-weight:700}.sub{font-size:19px;fill:#697087}.actor{font-size:21px;font-weight:700}.use{font-size:18px}.boundary{fill:#f8f7f3;stroke:#303650;stroke-width:3}.oval{fill:#fff;stroke:#b86e35;stroke-width:2.5}.line{fill:none;stroke:#657087;stroke-width:2.4}.actorLine{stroke:#303650;stroke-width:3;fill:none}.note{font-size:16px;fill:#73798b}
+</style></defs>
+<rect width="1600" height="1240" fill="#f2f1ec"/>
+<text x="800" y="58" class="head" text-anchor="middle">ДИАГРАММА ПРЕЦЕДЕНТОВ</text><text x="800" y="92" class="sub" text-anchor="middle">Школа танцев «Ритм жизни»</text>
+<rect x="330" y="135" width="970" height="1010" rx="26" class="boundary"/><text x="815" y="178" class="actor" text-anchor="middle">Информационная система школы</text>
+<!-- use cases -->
+<g class="oval">
+<ellipse cx="600" cy="260" rx="190" ry="42"/><ellipse cx="1000" cy="260" rx="205" ry="42"/>
+<ellipse cx="600" cy="390" rx="190" ry="42"/><ellipse cx="1000" cy="390" rx="205" ry="42"/>
+<ellipse cx="600" cy="520" rx="190" ry="42"/><ellipse cx="1000" cy="520" rx="205" ry="42"/>
+<ellipse cx="600" cy="650" rx="190" ry="42"/><ellipse cx="1000" cy="650" rx="205" ry="42"/>
+<ellipse cx="600" cy="780" rx="190" ry="42"/><ellipse cx="1000" cy="780" rx="205" ry="42"/>
+<ellipse cx="800" cy="910" rx="220" ry="42"/><ellipse cx="800" cy="1020" rx="260" ry="38"/>
+</g>
+<g class="use" text-anchor="middle">
+<text x="600" y="267">Просмотреть направления</text><text x="1000" y="267">Рассчитать стоимость абонемента</text>
+<text x="600" y="397">Отправить заявку на пробное занятие</text><text x="1000" y="397">Проконсультировать клиента</text>
+<text x="600" y="527">Предоставить данные и согласие</text><text x="1000" y="527">Зарегистрировать клиента</text>
+<text x="600" y="657">Выбрать услугу и формат занятий</text><text x="1000" y="657">Принять оплату и выдать абонемент</text>
+<text x="600" y="787">Оплатить выбранный абонемент</text><text x="1000" y="787">Закрепить педагога за абонементом</text>
+<text x="800" y="917">Вести учёт клиентов и педагогов</text><text x="800" y="1027">Проводить назначенные занятия</text>
+</g>
+<!-- actors -->
+<g class="actorLine"><circle cx="115" cy="385" r="24"/><path d="M115 409v95m-48 -48h96m-48 48l-38 62m38-62 38 62"/>
+<circle cx="1485" cy="455" r="24"/><path d="M1485 479v95m-48 -48h96m-48 48l-38 62m38-62 38 62"/>
+<circle cx="145" cy="850" r="24"/><path d="M145 874v95m-48 -48h96m-48 48-38 62m38-62 38 62"/>
+<circle cx="1455" cy="850" r="24"/><path d="M1455 874v95m-48 -48h96m-48 48-38 62m38-62 38 62"/></g>
+<g class="actor" text-anchor="middle"><text x="115" y="625">Клиент</text><text x="1485" y="700">Менеджер</text><text x="145" y="1090">Педагог групповых</text><text x="145" y="1115">занятий</text><text x="1455" y="1090">Педагог индивидуальных</text><text x="1455" y="1115">занятий</text></g>
+<!-- actor associations -->
+<g class="line">
+<path d="M139 390L410 260M139 405L410 390M139 425L410 520M139 444L410 650M139 462L410 780"/>
+<path d="M1460 455L1205 390M1460 475L1205 520M1460 495L1205 650M1460 515L1205 780M1460 535L1020 910"/>
+<path d="M168 875L540 1020M1432 875L1060 1020"/>
+</g>
+<text x="800" y="1215" class="note" text-anchor="middle">Уровень модели: основные бизнес-процессы школы и взаимодействие с веб-приложением</text>
+</svg>

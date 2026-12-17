@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1320" viewBox="0 0 1700 1320" role="img" aria-labelledby="title desc">
+<title id="title">Диаграмма классов предметной области школы танцев «Ритм жизни»</title>
+<desc id="desc">Диаграмма классов клиента, менеджера, направления, абонемента, оплаты, заявки на пробное занятие, педагога и двух специализаций педагога. Показаны связи и кратности.</desc>
+<defs><style>
+text{font-family:Arial,sans-serif;fill:#20243a}.title{font-size:34px;font-weight:700}.sub{font-size:18px;fill:#6a7187}.box{fill:#fff;stroke:#34405e;stroke-width:2.5}.head{fill:#e9ecf4;stroke:#34405e;stroke-width:2}.name{font-size:22px;font-weight:700}.body{font-size:16px}.line{fill:none;stroke:#6b748c;stroke-width:2.5}.mult{font-size:15px;fill:#6a7187}.legend{font-size:16px;fill:#6a7187}.inherit{fill:#f4f3ef;stroke:#6b748c;stroke-width:2.5}
+</style></defs>
+<rect width="1700" height="1320" fill="#f4f3ef"/><text x="850" y="58" class="title" text-anchor="middle">ДИАГРАММА КЛАССОВ</text><text x="850" y="90" class="sub" text-anchor="middle">Предметная область школы танцев «Ритм жизни»</text>
+<!-- Классы верхнего уровня -->
+<g><rect x="70" y="145" width="350" height="265" rx="8" class="box"/><rect x="70" y="145" width="350" height="50" rx="8" class="head"/><text x="245" y="178" class="name" text-anchor="middle">Клиент</text><g class="body"><text x="92" y="230">- идентификатор: number</text><text x="92" y="261">- ФИО: string</text><text x="92" y="292">- адрес: string</text><text x="92" y="323">- телефон: string</text><text x="92" y="354">- email: string</text><text x="92" y="385">- согласие: boolean</text></g></g>
+<g><rect x="675" y="145" width="350" height="295" rx="8" class="box"/><rect x="675" y="145" width="350" height="50" rx="8" class="head"/><text x="850" y="178" class="name" text-anchor="middle">Менеджер</text><g class="body"><text x="697" y="230">- идентификатор: number</text><text x="697" y="261">- ФИО: string</text><text x="697" y="292">- телефон: string</text><text x="697" y="337">+ консультироватьКлиента()</text><text x="697" y="368">+ зарегистрироватьКлиента()</text><text x="697" y="384">+ назначитьПедагога()</text><text x="697" y="415">+ вестиУчёт()</text></g></g>
+<g><rect x="1280" y="145" width="350" height="265" rx="8" class="box"/><rect x="1280" y="145" width="350" height="50" rx="8" class="head"/><text x="1455" y="178" class="name" text-anchor="middle">Направление</text><g class="body"><text x="1302" y="230">- идентификатор: string</text><text x="1302" y="261">- название: string</text><text x="1302" y="292">- описание: string</text><text x="1302" y="323">- цена занятия: number</text><text x="1302" y="368">+ получитьОписание()</text><text x="1302" y="399">+ получитьЦену()</text></g></g>
+<!-- Средний ряд -->
+<g><rect x="70" y="550" width="350" height="230" rx="8" class="box"/><rect x="70" y="550" width="350" height="50" rx="8" class="head"/><text x="245" y="583" class="name" text-anchor="middle">ЗаявкаНаПробноеЗанятие</text><g class="body"><text x="92" y="635">- идентификатор: number</text><text x="92" y="666">- ФИО, телефон, email</text><text x="92" y="697">- направление: string</text><text x="92" y="728">- согласие: boolean</text><text x="92" y="759">+ отправить()</text></g></g>
+<g><rect x="675" y="520" width="350" height="295" rx="8" class="box"/><rect x="675" y="520" width="350" height="50" rx="8" class="head"/><text x="850" y="553" class="name" text-anchor="middle">Абонемент</text><g class="body"><text x="697" y="605">- идентификатор: number</text><text x="697" y="636">- форма: групповая / индивидуальная</text><text x="697" y="667">- срок: разовый / месяц</text><text x="697" y="698">- количество занятий: number</text><text x="697" y="729">- стоимость: number</text><text x="697" y="760">- дата начала: date</text><text x="697" y="791">+ активировать()</text></g></g>
+<g><rect x="1280" y="550" width="350" height="230" rx="8" class="box"/><rect x="1280" y="550" width="350" height="50" rx="8" class="head"/><text x="1455" y="583" class="name" text-anchor="middle">Оплата</text><g class="body"><text x="1302" y="635">- идентификатор: number</text><text x="1302" y="666">- сумма: number</text><text x="1302" y="697">- дата: datetime</text><text x="1302" y="728">- способ: string</text><text x="1302" y="759">+ подтвердить()</text></g></g>
+<!-- Нижний ряд: педагог и наследники -->
+<g><rect x="675" y="930" width="350" height="200" rx="8" class="box"/><rect x="675" y="930" width="350" height="50" rx="8" class="head"/><text x="850" y="963" class="name" text-anchor="middle">Педагог (общий класс)</text><g class="body"><text x="697" y="1015">- идентификатор: number</text><text x="697" y="1046">- ФИО: string</text><text x="697" y="1077">- направления: набор</text><text x="697" y="1108">+ вестиЗанятие()</text></g></g>
+<g><rect x="90" y="1165" width="470" height="120" rx="8" class="box"/><rect x="90" y="1165" width="470" height="45" rx="8" class="head"/><text x="325" y="1196" class="name" text-anchor="middle">ПедагогГрупповыхЗанятий</text><text x="112" y="1248" class="body">+ вестиГрупповоеЗанятие()</text></g>
+<g><rect x="1140" y="1165" width="470" height="120" rx="8" class="box"/><rect x="1140" y="1165" width="470" height="45" rx="8" class="head"/><text x="1375" y="1196" class="name" text-anchor="middle">ПедагогИндивидуальныхЗанятий</text><text x="1162" y="1248" class="body">+ вестиИндивидуальноеЗанятие()</text></g>
+<!-- Связи предметной области -->
+<g class="line">
+<!-- Клиент подаёт много заявок на пробное занятие -->
+<path d="M245 410V550"/>
+<!-- Один клиент может приобрести несколько абонементов -->
+<path d="M420 280H520V680H675"/>
+<!-- Менеджер оформляет и сопровождает абонементы -->
+<path d="M850 440V520"/>
+<!-- Абонемент относится к одному направлению -->
+<path d="M1280 280H1180V620H1025"/>
+<!-- Для одного абонемента оформляется одна оплата -->
+<path d="M1025 720H1280"/>
+<!-- За абонементом закрепляется педагог -->
+<path d="M850 930V815"/>
+<!-- Педагог может вести несколько направлений -->
+<path d="M1455 410V865H1100V1030H1025"/>
+<!-- Направление выбирается в заявке на пробное занятие -->
+<path d="M1280 370H1230V475H470V665H420"/>
+<!-- Специализации наследуют общий класс педагога -->
+<path d="M325 1165V1140H830V1155"/><path d="M1375 1165V1140H870V1155"/>
+<path d="M850 1130L830 1155L870 1155Z" class="inherit"/>
+</g>
+<g class="mult">
+<text x="258" y="430">1</text><text x="258" y="540">0..*</text>
+<text x="435" y="267">1</text><text x="545" y="665">0..*</text>
+<text x="865" y="430">1</text><text x="865" y="510">0..*</text>
+<text x="1260" y="267">1</text><text x="1040" y="608">0..*</text>
+<text x="1040" y="707">1</text><text x="1255" y="707">1</text>
+<text x="865" y="910">1</text><text x="865" y="835">0..*</text>
+<text x="1468" y="430">1..*</text><text x="1110" y="1018">0..*</text>
+</g>
+<text x="850" y="1308" class="legend" text-anchor="middle">Менеджер закрепляет педагога за абонементом; педагог может вести несколько направлений.</text>
+</svg>
